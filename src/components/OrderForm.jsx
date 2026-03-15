@@ -67,7 +67,7 @@ export default function OrderForm() {
         quantity:form.quantity,
         note:`Email:${form.email} | Street:${form.street} | Postcode:${form.postcode} | Note:${form.note}`
       }
-      const res = await fetch('http://localhost:5000/api/order', {
+      const res = await fetch('https://subhantraders-backend.onrender.com/api/order', {
         method:'POST', headers:{'Content-Type':'application/json'},
         body:JSON.stringify(payload)
       })
