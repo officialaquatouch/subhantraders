@@ -6,7 +6,7 @@ const Y = '#FFCC00'
 const B = '#10107A'
 
 const PRODUCTS = [
-  { label:'400W National Iron — Rs. 2,800',       value:'400W National Iron',       price:2800 },
+  { label:'400W National Iron — Rs. 2,999',       value:'400W National Iron',       price:2999 },
   { label:'1000W National Iron — Rs. 3,200',      value:'1000W National Iron',      price:3200 },
   { label:'1000W Panasonic Iron — Rs. 3,200',     value:'1000W Panasonic Iron',     price:3200 },
   { label:'Wholesale Order — Contact for Rates',  value:'Wholesale Order',          price:0    },

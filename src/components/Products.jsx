@@ -6,7 +6,7 @@ const B = '#10107A'
 
 const products = [
   {
-    tag: 'Best Seller', watt: '400', urdu: '400 واٹ', price: 2800, unit_price: 2800,
+    tag: 'Best Seller', watt: '400', urdu: '400 واٹ', price: 2999, unit_price: 2999,
     features: [
       { en: '70% Energy Saving', ur: '70% بجلی کی بچت' },
       { en: 'Long Wire',         ur: 'لمبی تار' },
@@ -70,8 +70,7 @@ export default function Products() {
                 <div style={{position:'absolute',top:'14px',left:'14px',background:B,color:Y,fontSize:'0.6rem',fontWeight:700,letterSpacing:'2px',padding:'5px 12px',textTransform:'uppercase'}}>
                   {p.tag}
                 </div>
-                <img src="/iron.png" alt={`MS Iron ${p.watt}W`}
-                     style={{width:'180px',height:'180px',objectFit:'contain',filter:'drop-shadow(0 8px 24px rgba(16,16,122,0.12))',transition:'transform 0.4s'}}
+                <img src={i === 0 ? "/iron400.png" : "/iron.png"} alt={`MS Iron ${p.watt}W`}                     style={{width:'180px',height:'180px',objectFit:'contain',filter:'drop-shadow(0 8px 24px rgba(16,16,122,0.12))',transition:'transform 0.4s'}}
                      onMouseEnter={e => e.currentTarget.style.transform='scale(1.05)'}
                      onMouseLeave={e => e.currentTarget.style.transform='scale(1)'} />
               </div>
